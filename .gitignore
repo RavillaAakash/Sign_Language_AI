@@ -1,0 +1,43 @@
+# Python / Backend
+**/venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+**/.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment & Secrets
+backend/.env
+.env.local
+
+# Node / Frontend
+**/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Large Model Artifacts (>100MB GitHub limit)
+backend/app/ai_models/cnn/asl_model.h5
+
+# Generated Runtime / Test Outputs
+assessment_report.xlsx
+learning_report.pdf
+backend/assessment_report.xlsx
+backend/learning_report.pdf
+backend/certificates/*.pdf
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Nested legacy clone directory
+Sign_Language_AI/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
